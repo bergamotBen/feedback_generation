@@ -1,0 +1,81 @@
+{
+  "predict": {
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "paragraph": "I realize that you have been wondering if you should require all students to perform community service. In this letter i am going to give my opinion on what i think. In my opinion, i think you should make all students perform some type of community service. I think this is a good idea so that students will be more involved in their community and so that our community will become a better one.",
+        "feedback": "You've clearly stated your opinion on this issue. To make it even stronger, you could explain why community service is important to you. What specific benefits do you think students will gain from participating in community service? How would you develop a plan for implementing this requirement?"
+      },
+      {
+        "paragraph": "I don't think that making everyone do community service would be a good idea.",
+        "feedback": "Your response is quite brief. What are some reasons why you think making everyone do community service wouldn't be a good idea? How could you develop this argument further?"
+      },
+      {
+        "paragraph": "Personally i don't enjoy community service but I still do it by helping the elderly by fixing up their porches or building a ramp for them if they are confined to a wheelchair.",
+        "feedback": "It's great that you're helping the elderly in your community. You might want to think about why you don't enjoy community service - is it because of the work itself, or something else? How could you explain this to someone who doesn't understand why you wouldn't want to help others?"
+      },
+      {
+        "paragraph": "People could even help the old person taking they're grocery to the car. You could do a lot of things for community services. You could wash the dishes for your mom or clean the house. they're a lot of things you could do. I think that Ms. TEACHER_NAME",
+        "feedback": "You've made some great suggestions about community service! However, it would be helpful to explain why these actions are important. How do they benefit others? What can we learn from doing them?"
+      },
+      {
+        "paragraph": "From my perspective, I would do the work because despite the fact that I play a lot of basketball and volleyball leagues at once, even I can fit in some community service. I don't believe that it is a matter of being able to fit it into your schedule, but a matter of being motivated to participate in these events. In the past I have taken part in some community service activities, when I reflect on those memories I have come to realize why some young adults as well as children do not like them. This is because there are two different types of community service events. One's that you can take part in and enjoy and ones that are boring that you have to put up with anyway. These can be fit into categories for different people interests.",
+        "feedback": "You've made a good point about community service being about motivation. I think you could develop this idea further by talking about what kinds of events are enjoyable, and how we can make sure that everyone has a positive experience. You also mentioned two types of community service events - one that people enjoy and one that they don't like. How would you categorize the basketball and volleyball leagues into these categories?"
+      },
+      {
+        "paragraph": "Being a well-rounded student will help them get into colleges because if they can participate in the community, keep up their grades, and do a sport, they are practicing good time management, a necessary skill in the later years in school as well as in the workplace.",
+        "feedback": "You've got some great points about being a well-rounded student. It would be good to think of more examples of how these skills can benefit someone in college or later on in life. How could you develop this idea further?"
+      },
+      {
+        "paragraph": "Last but certainly not least helping the community is a good thing and it's the kindness out of your own heart that counts. You may not get a reward but you helped the community out so u rewarded the community. By helping the community it kept other kids out of trouble, it helped the community look and be better, but it also helped keep it clean and health. So for all those kids out there helping the community , thank you from me and others how appreciate you.",
+        "feedback": "This is a very heartwarming paragraph. You've made some great points about the rewards of helping others. One thing that might make this even stronger is to think about how you could expand on your ideas. For example, what specific ways did helping the community keep kids out of trouble? How did it help the community look and be better? What does \"kept it clean and healthy\" mean exactly?"
+      },
+      {
+        "paragraph": "I also think that it would be a great idea at our school if we make a group of students and get together twice a week and go clean up around the school or around the neighborhood. Most schools are not IB schools like our school is, but being a IB school i think we should be required IB (community service) hours.",
+        "feedback": "I like your idea of organizing regular clean-up sessions at school. It's a great way to give back to the community and promote teamwork among students. You could also explore how this initiative could be tied into the IB program, perhaps by requiring students to complete a certain number of hours as part of their service learning requirements."
+      },
+      {
+        "paragraph": "When students partake in community service, not only are they helping the community and helping themselves, they are helping to raise the property value on homes. If the streets get cleaned up and people hear about how nice our community is, then more people will want to join our community and be apart of a special group of people always helping each other out. Participating in the community would also lower our number of obese people considering that you will be getting active and not sitting home on the couch with potato chips, watching television or playing video games. It would lower your electricity bill since you will be outside more.",
+        "feedback": "You've made some great points about community service. I think it would be good to expand on one of your ideas a bit more. For example, you could talk about how community service can help people meet new friends or develop new skills. How does this relate to the benefits of participating in community service?"
+      },
+      {
+        "paragraph": "One last reason why i don't think this is a good idea is because this can interfere with a students school work. For example if a student hadn't performed a community service by the end of the school year and they were busy thinking about that and they weren't focused on the lesson in his class. It could also stress the student out.",
+        "feedback": "You're right to consider how this might affect a student's school work. How could you develop this idea further? What other ways could community service interfere with a student's studies?"
+      },
+      {
+        "paragraph": "I think all the students should community service because they can help the environment.",
+        "feedback": "This is a good start. You could develop this idea further by explaining why community service would be beneficial for the environment. What specific actions or projects do you think students should be involved in? How would this help to make a positive impact on the environment?"
+      },
+      {
+        "paragraph": "He will now be more likely to serve his community and make a difference.",
+        "feedback": "This is a very positive statement. How did you come up with this idea? What does it mean to serve his community and make a difference? Could you give an example of someone who has done this in practice?"
+      }
+    ],
+    "signature": {
+      "instructions": "Give some actionable, supportive feedback to a GCSE-level student trying to improve the structure of the paragraph they have written.",
+      "fields": [
+        {
+          "prefix": "Paragraph:",
+          "description": "The student's work."
+        },
+        {
+          "prefix": "Reasoning: Let's think step by step in order to",
+          "description": "${reasoning}"
+        },
+        {
+          "prefix": "Feedback:",
+          "description": "Generated feedback"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.13",
+      "dspy": "3.0.3",
+      "cloudpickle": "3.1"
+    }
+  }
+}
