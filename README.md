@@ -9,6 +9,7 @@ A sample of some of the techniques used during my MSc project using small langua
 - 📝 [Data and preprocesssing](#-data-and-preprocessing)
 - 💬 [Feedback in the dataset](#-feedback-in-the-dataset)
 - 🤖 [Models](#-models)
+- 🔁 [Optimising the prompt](#-optimising-the-prompt)
 - 🧠 [The vector database](#-the-vector-database)
 - 🦉 [Evaluator](#-evaluator)
 
