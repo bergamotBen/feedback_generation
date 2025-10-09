@@ -51,11 +51,11 @@ streamlit run app.py
 
 The dataset created for the dissertation contains materials licensed for educational purposes only. The data used in this repo is adapted from the [Persuade 2.0 Corpus](https://www.kaggle.com/datasets/nbroad/persaude-corpus-2) To emulate the examples of writing used in my dissertation (GCSE English students), I have selected a random sample of 100 essays by tenth grade students. From this set, I selected 100 paragraphs longer than six words.
 
-The columns 'ID', 'text' and 'score' in [data.csv](data.csv) come from the original corpus.
+The columns 'ID', 'text' and 'score' in [data.csv](data/data.csv) come from the original corpus.
 
 ### 💬 Feedback in the dataset
 
-For demonstration purposes, the `feedback` columns in [data.csv](data.csv) are generated using the model developed during the project.
+For demonstration purposes, the `feedback` columns in [data.csv](data/data.csv) are generated using the model developed during the project.
 
 ## 🤖 Models
 
@@ -91,4 +91,4 @@ Average Metric: 62.00 / 20 (310.0%):
 INFO dspy.evaluate.evaluate: Average Metric: 62 / 20 (310.0%)
 ```
 
-(I struggle to understand this, if anyone can explain it to me, it'd be a great help!) Broadly, it says that out of the 20 iterations, the average score by the judge was 3.1 / 5. Not particularly great, but I think this can be attributed to the artificial data.
+(I struggle to make sense of this, if anyone can explain it to me, it'd be a great help!) Broadly, it says that out of the 20 iterations, the average score by the judge was 3.1 / 5. Not particularly great, but I think this can be attributed to the artificial data.
