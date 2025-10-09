@@ -64,7 +64,7 @@ For demonstration purposes, the `feedback` columns in [data.csv](data.csv) are g
 
 ## 🔁 Optimising the prompt
 
-[This notebook]('prompt_optimiser.ipynb') uses a DSPy Module (WriteFeedback), the LabeledFewShot optimizer (/teleprompter) and Evaluate, to create an optimised [few-shot prompt](optimized_write_feedback.json).
+[This notebook](prompt_optimiser.ipynb) uses a DSPy Module (WriteFeedback), the LabeledFewShot optimizer (/teleprompter) and Evaluate, to create an optimised [few-shot prompt](data/optimized_write_feedback.json).
 
 ### 🧠 The vector database
 
