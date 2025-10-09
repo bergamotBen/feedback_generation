@@ -3,7 +3,7 @@ import streamlit as st
 import pandas as pd
 
 # Data to display
-df = pd.read_csv('data.csv')
+df = pd.read_csv('../data/data.csv')
 cols = ['text','feedback_llama', 'feedback_mistral']
 selected_df = df[cols]
 
@@ -15,14 +15,12 @@ column_map = {
 
 display_df = selected_df.rename(columns=column_map)
 
-with open('optimized_write_feedback.json', 'r') as f:
+with open('../data/optimized_write_feedback.json', 'r') as f:
     json = json.load(f)
 
 # Page layout
 st.title("Data Explorer")
 st.subheader("Writing and feedback dataset.")
-
-prompt = pd.read_json('optimized_write_feedback.json')
 
 st.dataframe(display_df, use_container_width=True)
 

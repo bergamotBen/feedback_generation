@@ -23,18 +23,20 @@ def setup_dspy():
     dspy.configure(lm=feedback_llm)
     return feedback_llm
 
+llm_setup = setup_dspy()
+
 write_feedback = dspy.ChainOfThought(WriteFeedback)
 
-json_path = "optimized_write_feedback.json"
+json_path = "../data/optimized_write_feedback.json"
 
 write_feedback.load(json_path)
 
 prompts = [
     "Write a paragraph about the benefits of volunteering.",
-    "Describe a memorable travel experience.",
-    "Explain the importance of healthy eating.",
-    "Discuss the impact of technology on education.",
-    "Share your thoughts on climate change."
+    "Write a paragraph about the importance of school uniforms",
+    "Write a paragraph about how phones are impacting our social relationships",
+    "Write a paragraph about how AI is changing education.",
+    "Write a paragraph about the importance of recycling."
 ]
 
 st.session_state.setdefault("reveal_button_isDisabled", False)

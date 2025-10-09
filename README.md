@@ -2,11 +2,10 @@
 
 A sample of some of the techniques used during my MSc project using small language models to generate formative writing feedback.
 
-❗️ This repo is under active development! Check back tomorrow! ❗️
-
 ## Contents
 
 - ⚙️ [Tools](#️-tools)
+- ▶️ [Try it for yourself](#️-try-it-for-yourself)
 - 📝 [Data and preprocesssing](#-data-and-preprocessing)
 - 💬 [Feedback in the dataset](#-feedback-in-the-dataset)
 - 🤖 [Models](#-models)
@@ -20,8 +19,33 @@ A sample of some of the techniques used during my MSc project using small langua
 - Langchain: a framework for developing LLM applications.
 - Chroma: an open-source vector database.
 - Pandas: a Python library for manipulation and analysis of structured data.
+- Streamlit: a little app builder.
 
 The full list of packages is listed in `requirements.txt`.
+
+## ▶️ Try it for yourself
+
+Have a look at the results on your local machine.
+
+1. Create a venv
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+2. Install requirements
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Run the app
+
+```bash
+cd app
+streamlit run app.py
+```
 
 ## 📝 Data and preprocessing
 
